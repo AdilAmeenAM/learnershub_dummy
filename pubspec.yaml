@@ -1,0 +1,73 @@
+name: learnershub
+description: "Learner's HUB App"
+
+publish_to: 'none' # Remove this line if you wish to publish to pub
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  get: ^4.7.2
+  http: ^1.4.0
+  lottie: ^3.3.1
+  share_plus: ^11.0.0
+  get_storage: ^2.1.1
+  screen_protector: ^1.4.2
+  country_picker: ^2.0.23
+  otp_autofill: ^4.1.0
+  carousel_slider: ^5.1.1
+  cached_network_image: ^3.4.1
+  flutter_html:
+  video_player: ^2.10.0
+  dio: ^5.9.0
+  step_progress_indicator: ^1.0.2
+  card_swiper: ^3.0.1
+  flutter_rating_bar: ^4.0.1
+  intl: ^0.20.2
+  url_launcher: ^6.3.2
+  image_picker: ^1.1.2
+  intl_phone_field: ^3.0.1
+  file_picker: ^10.1.9
+  flutter_cached_pdfview: ^0.4.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.1
+
+
+flutter_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  image_path: "assets/logo/logo.png"
+  image_path_ios: "assets/logo/logo_ios.png"
+
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: poppins_bold
+      fonts:
+        - asset: assets/fonts/poppins_bold.otf
+    - family: poppins_light
+      fonts:
+        - asset: assets/fonts/poppins_light.otf
+    - family: poppins_regular
+      fonts:
+        - asset: assets/fonts/poppins_regular.otf
+
+  assets:
+    - assets/bg/
+    - assets/icons/
+    - assets/img/
+    - assets/lotties/
+    - assets/logo/
+    - assets/onboard/
+    - assets/temp/
